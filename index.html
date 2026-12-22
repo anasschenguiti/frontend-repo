@@ -1,0 +1,7 @@
+<!doctype html>
+<meta charset="utf-8">
+<h1>TP DevOps</h1>
+<p id="msg">...</p>
+<script>
+fetch('/api/hello').then(r => r.text()).then(t => msg.textContent = t);
+</script>
